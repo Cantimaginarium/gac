@@ -971,9 +971,9 @@
         "round": 9,
         "raceName": "Portuguese Grand Prix",
         "circuitId": "portimao",
-        "circuitName": "AutÃ³dromo Internacional do Algarve",
+        "circuitName": "Autódromo Internacional do Algarve",
         "country": "Portugal",
-        "locality": "PortimÃ£o",
+        "locality": "Portimão",
         "sessions": [
           {
             "type": "FP1",
@@ -1312,7 +1312,7 @@
         "round": 20,
         "raceName": "Mexico City Grand Prix",
         "circuitId": "rodriguez",
-        "circuitName": "AutÃ³dromo Hermanos RodrÃ­guez",
+        "circuitName": "Autódromo Hermanos Rodríguez",
         "country": "Mexico",
         "locality": "Mexico City",
         "sessions": [
@@ -1341,11 +1341,11 @@
       {
         "season": 2027,
         "round": 21,
-        "raceName": "SÃ£o Paulo Grand Prix",
+        "raceName": "São Paulo Grand Prix",
         "circuitId": "interlagos",
-        "circuitName": "AutÃ³dromo JosÃ© Carlos Pace",
+        "circuitName": "Autódromo José Carlos Pace",
         "country": "Brazil",
-        "locality": "SÃ£o Paulo",
+        "locality": "São Paulo",
         "sessions": [
           {
             "type": "FP1",
