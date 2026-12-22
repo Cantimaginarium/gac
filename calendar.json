@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T18:12:41Z",
+  "updatedAt": "2026-12-22T19:42:10Z",
   "seasons": {
     "2026": [
       {
@@ -713,6 +713,752 @@
           {
             "type": "RACE",
             "startUtc": "2026-12-06T13:00:00Z"
+          }
+        ]
+      }
+    ],
+    "2027": [
+      {
+        "season": 2027,
+        "round": 1,
+        "raceName": "Bahrain Grand Prix",
+        "circuitId": "bahrain",
+        "circuitName": "Bahrain International Circuit",
+        "country": "Bahrain",
+        "locality": "Sakhir",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-03-12T11:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-03-12T15:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-03-13T12:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-03-13T16:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-03-14T15:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 2,
+        "raceName": "Saudi Arabian Grand Prix",
+        "circuitId": "jeddah",
+        "circuitName": "Jeddah Corniche Circuit",
+        "country": "Saudi Arabia",
+        "locality": "Jeddah",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-03-19T13:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-03-19T17:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-03-20T13:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-03-20T17:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-03-21T18:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 3,
+        "raceName": "Australian Grand Prix",
+        "circuitId": "albert_park",
+        "circuitName": "Albert Park Grand Prix Circuit",
+        "country": "Australia",
+        "locality": "Melbourne",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-04-02T01:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-04-02T05:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-04-03T01:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-04-03T05:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-04-04T05:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 4,
+        "raceName": "Japanese Grand Prix",
+        "circuitId": "suzuka",
+        "circuitName": "Suzuka Circuit",
+        "country": "Japan",
+        "locality": "Suzuka",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-04-09T02:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-04-09T06:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-04-10T02:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-04-10T06:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-04-11T06:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 5,
+        "raceName": "Chinese Grand Prix",
+        "circuitId": "shanghai",
+        "circuitName": "Shanghai International Circuit",
+        "country": "China",
+        "locality": "Shanghai",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-04-16T04:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-04-16T08:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-04-17T04:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-04-17T08:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-04-18T07:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 6,
+        "raceName": "Miami Grand Prix",
+        "circuitId": "miami",
+        "circuitName": "Miami International Autodrome",
+        "country": "USA",
+        "locality": "Miami",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-04-30T16:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-04-30T20:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-05-01T16:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-05-01T20:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-05-02T20:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 7,
+        "raceName": "Canadian Grand Prix",
+        "circuitId": "villeneuve",
+        "circuitName": "Circuit Gilles Villeneuve",
+        "country": "Canada",
+        "locality": "Montreal",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-05-21T16:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-05-21T20:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-05-22T16:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-05-22T20:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-05-23T19:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 8,
+        "raceName": "Monaco Grand Prix",
+        "circuitId": "monaco",
+        "circuitName": "Circuit de Monaco",
+        "country": "Monaco",
+        "locality": "Monte Carlo",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-06-04T10:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-06-04T14:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-06-05T10:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-06-05T14:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-06-06T13:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 9,
+        "raceName": "Portuguese Grand Prix",
+        "circuitId": "portimao",
+        "circuitName": "AutÃ³dromo Internacional do Algarve",
+        "country": "Portugal",
+        "locality": "PortimÃ£o",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-06-18T12:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-06-18T16:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-06-19T11:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-06-19T15:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-06-20T14:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 10,
+        "raceName": "British Grand Prix",
+        "circuitId": "silverstone",
+        "circuitName": "Silverstone Circuit",
+        "country": "UK",
+        "locality": "Silverstone",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-07-02T11:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-07-02T15:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-07-03T11:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-07-03T15:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-07-04T14:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 11,
+        "raceName": "Austrian Grand Prix",
+        "circuitId": "red_bull_ring",
+        "circuitName": "Red Bull Ring",
+        "country": "Austria",
+        "locality": "Spielberg",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-07-09T11:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-07-09T15:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-07-10T10:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-07-10T14:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-07-11T13:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 12,
+        "raceName": "Belgian Grand Prix",
+        "circuitId": "spa",
+        "circuitName": "Circuit de Spa-Francorchamps",
+        "country": "Belgium",
+        "locality": "Spa",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-07-23T11:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-07-23T15:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-07-24T10:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-07-24T14:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-07-25T13:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 13,
+        "raceName": "Hungarian Grand Prix",
+        "circuitId": "hungaroring",
+        "circuitName": "Hungaroring",
+        "country": "Hungary",
+        "locality": "Budapest",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-07-30T11:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-07-30T15:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-07-31T10:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-07-31T14:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-08-01T13:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 14,
+        "raceName": "Italian Grand Prix",
+        "circuitId": "monza",
+        "circuitName": "Autodromo Nazionale di Monza",
+        "country": "Italy",
+        "locality": "Monza",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-09-03T10:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-09-03T14:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-09-04T10:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-09-04T14:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-09-05T13:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 15,
+        "raceName": "Spanish Grand Prix",
+        "circuitId": "madring",
+        "circuitName": "Madring",
+        "country": "Spain",
+        "locality": "Madrid",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-09-10T11:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-09-10T15:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-09-11T10:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-09-11T14:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-09-12T13:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 16,
+        "raceName": "Azerbaijan Grand Prix",
+        "circuitId": "baku",
+        "circuitName": "Baku City Circuit",
+        "country": "Azerbaijan",
+        "locality": "Baku",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-09-24T08:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-09-24T12:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-09-25T08:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-09-25T12:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-09-26T11:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 17,
+        "raceName": "Turkish Grand Prix",
+        "circuitId": "istanbul",
+        "circuitName": "Istanbul Park",
+        "country": "Turkey",
+        "locality": "Istanbul",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-10-01T10:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-10-01T14:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-10-02T09:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-10-02T13:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-10-03T12:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 18,
+        "raceName": "Singapore Grand Prix",
+        "circuitId": "marina_bay",
+        "circuitName": "Marina Bay Street Circuit",
+        "country": "Singapore",
+        "locality": "Singapore",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-10-08T09:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-10-08T13:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-10-09T09:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-10-09T13:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-10-10T12:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 19,
+        "raceName": "United States Grand Prix",
+        "circuitId": "americas",
+        "circuitName": "Circuit of the Americas",
+        "country": "USA",
+        "locality": "Austin",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-10-22T17:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-10-22T21:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-10-23T17:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-10-23T21:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-10-24T20:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 20,
+        "raceName": "Mexico City Grand Prix",
+        "circuitId": "rodriguez",
+        "circuitName": "AutÃ³dromo Hermanos RodrÃ­guez",
+        "country": "Mexico",
+        "locality": "Mexico City",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-10-29T18:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-10-29T22:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-10-30T17:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-10-30T21:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-10-31T20:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 21,
+        "raceName": "SÃ£o Paulo Grand Prix",
+        "circuitId": "interlagos",
+        "circuitName": "AutÃ³dromo JosÃ© Carlos Pace",
+        "country": "Brazil",
+        "locality": "SÃ£o Paulo",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-11-05T14:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-11-05T18:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-11-06T14:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-11-06T18:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-11-07T17:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 22,
+        "raceName": "Las Vegas Grand Prix",
+        "circuitId": "vegas",
+        "circuitName": "Las Vegas Strip Street Circuit",
+        "country": "USA",
+        "locality": "Las Vegas",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-11-19T00:30:00Z"
+          },
+          {
+            "type": "FP2",
+            "startUtc": "2027-11-19T04:00:00Z"
+          },
+          {
+            "type": "FP3",
+            "startUtc": "2027-11-20T00:30:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-11-20T04:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-11-21T04:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 23,
+        "raceName": "Qatar Grand Prix",
+        "circuitId": "losail",
+        "circuitName": "Lusail International Circuit",
+        "country": "Qatar",
+        "locality": "Lusail",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-12-03T13:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-12-03T17:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-12-04T14:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-12-04T18:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-12-05T16:00:00Z"
+          }
+        ]
+      },
+      {
+        "season": 2027,
+        "round": 24,
+        "raceName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas_marina",
+        "circuitName": "Yas Marina Circuit",
+        "country": "United Arab Emirates",
+        "locality": "Abu Dhabi",
+        "sessions": [
+          {
+            "type": "FP1",
+            "startUtc": "2027-12-10T09:30:00Z"
+          },
+          {
+            "type": "SPRINT_QUALI",
+            "startUtc": "2027-12-10T13:30:00Z"
+          },
+          {
+            "type": "SPRINT",
+            "startUtc": "2027-12-11T10:00:00Z"
+          },
+          {
+            "type": "QUALIFYING",
+            "startUtc": "2027-12-11T14:00:00Z"
+          },
+          {
+            "type": "RACE",
+            "startUtc": "2027-12-12T13:00:00Z"
           }
         ]
       }
